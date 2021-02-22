@@ -26,3 +26,25 @@ npm install node-sass --save-dev
 반대로 `npm uninstall node-sass --save-dev`를 하면 패키지를 삭제할 수 있다.<br>
 > package.json 파일이 해주는 역할은 이 프로젝트에 어떤 패키지들이 필요한지 명시해주는 것이다. <br>
 package.json 파일만 있으면, `npm install`이라는 명령어로 package.json 파일에 명시된(프로젝트에 필요한) 패키지들을 전부 자동설치 할 수 있다. 
+
+***
+
+* ## SASS 실행하기
+package.json 파일에 아래 코드를 추가해 SASS를 실행할 script를 지정해준다.
+```json
+
+  "scripts": {
+    "compile:sass": "node-sass [인풋 scss 파일경로] [아웃풋 css 파일경로]"
+  },
+``` 
+Ex(경로는 해당 파일들의 위치에 맞춰서 설정).<br>
+![image](https://user-images.githubusercontent.com/65105537/108681314-5d5b2100-7532-11eb-8e6f-dbfa12cd26d7.png)
+<br>
+Script와 경로 지정이 완료 되었다면 터미널에서 아래 명령어로 SCSS파일을 CSS파일로 컴파일 해준다. 
+```js
+npm run compile:sass
+```
+Ex(터미널 실행화면).<br>
+![image](https://user-images.githubusercontent.com/65105537/108682047-2c2f2080-7533-11eb-8a91-cdd975a5da54.png) 
+<br>
+이제 CSS 파일에 우리가 작성한 SCSS 코드들이 컴파일되어 들어가있는 것을 확인할 수 있을 것이다! 
