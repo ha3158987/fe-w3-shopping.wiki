@@ -34,11 +34,12 @@ package.json 파일에 아래 코드를 추가해 SASS를 실행할 script를 �
 ```json
 
   "scripts": {
-    "compile:sass": "node-sass [인풋 scss 파일경로] [아웃풋 css 파일경로]"
+    "compile:sass": "node-sass [인풋 scss 파일경로] [아웃풋 css 파일경로] -w"
   },
 ``` 
+참고로 `-w`는 변경사항이 생길 때마다 가장 최신상태로 업데이트 해준다는 뜻이다. Watch의 약자.<br>
 Ex(경로는 해당 파일들의 위치에 맞춰서 설정).<br>
-![image](https://user-images.githubusercontent.com/65105537/108681314-5d5b2100-7532-11eb-8e6f-dbfa12cd26d7.png)
+![image](https://user-images.githubusercontent.com/65105537/108684195-ed4e9a00-7535-11eb-84bd-739be14e12ec.png)
 <br>
 Script와 경로 지정이 완료 되었다면 터미널에서 아래 명령어로 SCSS파일을 CSS파일로 컴파일 해준다. 
 ```js
@@ -47,4 +48,5 @@ npm run compile:sass
 Ex(터미널 실행화면).<br>
 ![image](https://user-images.githubusercontent.com/65105537/108682047-2c2f2080-7533-11eb-8a91-cdd975a5da54.png) 
 <br>
-이제 CSS 파일에 우리가 작성한 SCSS 코드들이 컴파일되어 들어가있는 것을 확인할 수 있을 것이다! 
+이제 CSS 파일에 우리가 작성한 SCSS 코드들이 컴파일되어 들어가있는 것을 확인할 수 있을 것이다! <br>
+❗️이 때, 컴파일러가 실행되고 있는 상태라 터미널을 종료시키면 실행이 멈춰버린다. 따라서 터미널을 사용해야 한다면 `cmd + t`로 새 터미널 창을 열어서 사용할 것. 
