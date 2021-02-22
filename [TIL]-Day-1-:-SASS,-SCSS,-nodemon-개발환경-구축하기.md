@@ -1,12 +1,12 @@
 # Newly Learned...
 > ##### 목차 <br>
-> 1. Preprocessor(전처리기) <br>
-> 2. npm (node package manager) <br>
-> 3. SASS vs. SCSS <br>
-> 4. SASS 설치하기 <br>
-> 5. SASS 실행하기 <br>
-> 6. Nodemon 설치하기 <br>
-> 7. normalize.css & reset.css 설치하기<br>
+> 1. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-1-%3A-SASS%2C-SCSS%2C-nodemon-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0/_edit#preprocessor%EC%A0%84%EC%B2%98%EB%A6%AC%EA%B8%B0">Preprocessor(전처리기)</a> <br>
+> 2. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-1-%3A-SASS%2C-SCSS%2C-nodemon-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0/_edit#npm-node-package-manager">npm (node package manager)</a> <br>
+> 3. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-1-%3A-SASS%2C-SCSS%2C-nodemon-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0/_edit#sass-vs-scss">SASS vs. SCSS</a> <br>
+> 4. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-1-%3A-SASS%2C-SCSS%2C-nodemon-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0/_edit#sass-%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0">SASS 설치하기</a> <br>
+> 5. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-1-%3A-SASS%2C-SCSS%2C-nodemon-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0/_edit#sass-%EC%8B%A4%ED%96%89%ED%95%98%EA%B8%B0">SASS 실행하기</a> <br>
+> 6. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-1-%3A-SASS%2C-SCSS%2C-nodemon-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0/_edit#nodemon-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0">Nodemon 설치하기</a> <br>
+> 7. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-1-%3A-SASS%2C-SCSS%2C-nodemon-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0/_edit#normalizecss--resetcss-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0">normalize.css & reset.css 설치하기</a><br>
 
 ***
 
@@ -101,6 +101,8 @@ Normalize.css – https://necolas.github.io/normalize.css/ <br>
 <br>
 각 라이브러리의 이름과 동일하게 css파일을 생성하고 상단의 링크에서 제공하는 코드를 복 + 붙한다. 그리고 저장✨<br>
 <a href="http://designbase.co.kr/webcoding-10/" target="_blank">참고한 사용방법 가이드</a>  <br>
+ <br>
+<**파일 추가한 모습**> <br>
 ![image](https://user-images.githubusercontent.com/65105537/108747884-4ee82600-7581-11eb-89ea-65fa87e941ec.png) <br>
 <br>
 그리고 html파일 상단(head)에 아래와 같이 올바른 경로의`link`태그를 추가해 각 파일들을 연결해준다. 
