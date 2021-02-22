@@ -1,6 +1,28 @@
-## SASS vs. SCSS 
+# Newly Learned...
+* ## npm (node package manager)
+심플한 커멘드 라인 인터페이스로 로컬 컴퓨터에서 패키지들(오픈 소스 툴, 라이브러리, 프레임워크 등)을 설치하고 관리할 수 있게 도와준다. <br>
+
+***
+
+* ## SASS vs. SCSS 
 똑같이 실행이 되지만 문법이 다르다. <br>
 SCSS문법이 실제 CSS의 문법과 유사해 SASS보다 더 많이 선호된다. 
 ![스크린샷 2021-02-22 오후 2 26 05](https://user-images.githubusercontent.com/65105537/108666696-17469300-751b-11eb-8a4b-e63b19e1b3f8.png)
 
-## 
+***
+
+* ## SASS 컴파일러 설치하기
+터미널에서 프로젝트 파일로 옮겨간 뒤 아래 명령어를 입력한다. 
+```js
+//package.json 파일 만들기
+npm init 
+//sass 설치하기
+npm install node-sass --save-dev 
+```
+**package.json**파일에서 아래와 같이 `devDependencies: "node-sass"`가 보여진다면 정상적으로 설치가 된 것!<br>
+❗️명령어 끝에 `--save-dev`를 붙여주면 package.json 파일에 `devDependencies`로 추가되고, <br>
+❗️명령어 끝에 `--save`만 붙여주면 package.json 파일에 `depedencies`로 추가된다.<br>
+![image](https://user-images.githubusercontent.com/65105537/108676387-7b715300-752b-11eb-81bb-9bf5927f8e48.png)<br>
+반대로 `npm uninstall node-sass --save-dev`를 하면 패키지를 삭제할 수 있다.<br>
+> package.json 파일이 해주는 역할은 이 프로젝트에 어떤 패키지들이 필요한지 명시해주는 것이다. <br>
+package.json 파일만 있으면, `npm install`이라는 명령어로 package.json 파일에 명시된(프로젝트에 필요한) 패키지들을 전부 자동설치 할 수 있다. 
