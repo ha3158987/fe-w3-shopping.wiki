@@ -1,7 +1,17 @@
 # Newly Learned...
+> ##### 목차 <br>
+> 1. Preprocessor(전처리기) <br>
+> 2. npm (node package manager) <br>
+> 3. SASS vs. SCSS <br>
+> 4. SASS 설치하기 <br>
+> 5. SASS 실행하기 <br>
+> 6. Nodemon 설치하기 <br>
+> 7. normalize.css & reset.css 설치하기<br>
+
+***
 
 * ## Preprocessor(전처리기)
-Preprocessor란, 입력 데이터를 처리하여 다른 프로그램에 대한 입력으로서 사용되는 출력물을 만들어내는 프로그램을 말한다. 
+Preprocessor란, 입력 데이터를 처리하여 다른 프로그램에 대한 입력으로서 사용되는 출력물을 만들어내는 프로그램을 말한다.<br> 
 SASS는 사용자로 하여금 CSS를 보다 쉽게 입력할 수 있게하고, 입력된 데이터를 다시 CSS로 바꾸어 클라이언트(브라우저)가 이해할 수 있는 형태의 데이터로 전달한다.
 
 ***
@@ -62,8 +72,8 @@ Ex(터미널 실행화면).<br>
 ***
 
 * ## Nodemon 설치하기
-이것 역시 설치방법은 유사하다. 
-프로젝트 폴더로 옮겨가서 아래 명령어를 입력한다.
+파일에 변화가 생길때마다 자동으로 적용해주는 노드몬.매번 refresh를 해야하는 수고스러움을 덜어준다.  <br>
+이것 역시 설치방법은 유사하다. 프로젝트 폴더로 옮겨가서 아래 명령어를 입력한다.
 ```js
 npm i -D nodemon
 ```
@@ -78,3 +88,24 @@ npm i -D nodemon
   },
 ```
 그래야지만 `npm start`를 했을 때 정상적으로 실행이 된다.
+
+***
+* ## normalize.css & reset.css 설치하기
+여태까지는 메인 css파일 상단에 초기화 코드들을 직접 타이핑 해왔지만 오늘만큼은 라이브러리를 써보기로 했다. <br>
+normalize.css와 reset.css는 브라우저에서 제공하는 기본 스타일을 초기화하는 방법으로 가장 많이 쓰인다.<br>
+<br>
+설치라는 말이 부적절하게 느껴질 정도로 세팅하는 방법은 간단하다. <br>
+<br>
+Reset.css – https://meyerweb.com/eric/tools/css/reset/ <br>
+Normalize.css – https://necolas.github.io/normalize.css/ <br>
+<br>
+각 라이브러리의 이름과 동일하게 css파일을 생성하고 상단의 링크에서 제공하는 코드를 복 + 붙한다. 그리고 저장✨<br>
+<a href="http://designbase.co.kr/webcoding-10/" target="_blank">참고한 사용방법 가이드</a>  <br>
+![image](https://user-images.githubusercontent.com/65105537/108747884-4ee82600-7581-11eb-89ea-65fa87e941ec.png) <br>
+<br>
+그리고 html파일 상단(head)에 아래와 같이 올바른 경로의`link`태그를 추가해 각 파일들을 연결해준다. 
+```html
+    <link rel='stylesheet' href='/stylesheets/normalize.css'/>
+    <link rel='stylesheet' href='/stylesheets/reset.css'/>
+```
+
