@@ -1,4 +1,4 @@
-# Newly Learned...
+# Newly Learned 📝
 >##### 목차
 >1. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95#variable-%EB%A7%8C%EB%93%A4%EA%B8%B0">Variable 만들기</a><br>
 >2. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95#nesting-%ED%95%98%EA%B8%B0">Nesting 하기</a><br>
