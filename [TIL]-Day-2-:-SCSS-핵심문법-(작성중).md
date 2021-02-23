@@ -5,8 +5,9 @@
 >3. <a href="">link & :hover </a>
 >4. <a href="">darken() & lighten()</a>
 >5. <a href="">Mixins</a>
->6. <a href=""></a>
->7. <a href="">float  사용 시 clearfix 가상요소 만들기</a>
+>6. <a href="">Function 사용하기</a>
+>7. <a href="">Extend 사용하기</a>
+>8. <a href="">float  사용 시 clearfix 가상요소 만들기</a>
 
 ***
 
@@ -141,9 +142,84 @@ nav {
   @include clearfix;
 }
 ```
+Mixin은 함수와 유사하게 작동하기 때문에 아래의 예시처럼 **argument**를 넘겨줄 수도 있다. 
+```scss
+//정의하기
+@mixin style-link-text($color) {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: $color;
+}
+
+//사용하기 
+$color-text-dark: #333;
+$color-text-light: #eee;
+a:link {
+  @include style-link-text($color-text-dark);
+}
+.btn-hot:link {
+  @include style-link-text($color-text-light);
+}
+```
+
+***
+
+* ## function(함수) 사용하기
+
+SCSS에서는 필요시 함수를 사용할 수도 있다. (다만 잘 쓰이지는 않는다고 한다. 참고로 알아둘 것.)
+```scss
+//정의하기
+@function divide ($a, $b) {
+  @return $a / $b;
+}
+
+//사용하기
+nav {
+  margin: divide(60, 2) * 1px; //30px이 된다. 'px'이라는 단위를 붙여주기 위해서 1px을 곱했다. 
+}
+```
 
 
 ***
+
+* ## extend 사용하기
+mixin과 유사하게 재사용되는 코드 뭉치들을 묶어서 중복을 줄여주는 `extend`라는 기능이 있다.<br>
+셀렉터 앞에 `%`를 붙여 정의하고, `extend`로 호출해서 사용한다.
+```scss
+//정의하기
+%btn-placeholder {
+  padding: 10px;
+  display: inline-block;
+  text-align: center;
+  border-radius: 100px;
+  width: $width-button;
+  @include style-link-text($color-text-light);
+}
+
+//사용하기
+.btn-main {
+  &:link {
+    @extend %btn-placeholder;
+    background-color: $color-secondary;
+  }
+}
+
+.btn-hot {
+  &:link {
+    @extend %btn-placeholder;
+    background-color: $color-tertiary;
+  }
+}
+```
+이쯤에서 드는 의문, <br>
+mixin과의 차이는 무엇일까? 그냥 mixin을 쓰면 안되려나?<br>
+<br>
+**mixin과 extend의 차이는 CSS로 컴파일을 했을 때 나타난다.**<br>
+_**mixin**은 `include`가 있는 <u>호출된 자리</u>에 mixin에서 정의된 코드가 모두 추가되는 반면,_<br>
+_**extend**는 `%` + 셀렉터로 <u>정의된 자리</u>에 적용된 셀렉터들이 추가된다._
+
+***
+
 
 * ## float  사용 시 clearfix 가상요소 만들기
 이브가 알려준 float 사용 팁❗️<br>
