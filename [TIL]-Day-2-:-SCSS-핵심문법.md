@@ -1,13 +1,13 @@
 # Newly Learned...
 >##### 목차
->1. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#variable-%EB%A7%8C%EB%93%A4%EA%B8%B0">Variable 만들기</a>
->2. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#nesting-%ED%95%98%EA%B8%B0">Nesting 하기</a>
->3. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#link--hover">link & :hover </a>
->4. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#darken--lighten">darken() & lighten()</a>
->5. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#mixins">Mixins</a>
->6. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#function%ED%95%A8%EC%88%98-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">Function 사용하기</a>
->7. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#extend-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">Extend 사용하기</a>
->8. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#float--%EC%82%AC%EC%9A%A9-%EC%8B%9C-clearfix-%EA%B0%80%EC%83%81%EC%9A%94%EC%86%8C-%EB%A7%8C%EB%93%A4%EA%B8%B0">float  사용 시 clearfix 가상요소 만들기</a>
+>1. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#variable-%EB%A7%8C%EB%93%A4%EA%B8%B0">Variable 만들기</a><br>
+>2. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#nesting-%ED%95%98%EA%B8%B0">Nesting 하기</a><br>
+>3. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#link--hover">link & :hover </a><br>
+>4. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#darken--lighten">darken() & lighten()</a><br>
+>5. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#mixins">Mixins</a><br>
+>6. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#function%ED%95%A8%EC%88%98-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">Function 사용하기</a><br>
+>7. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#extend-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">Extend 사용하기</a><br>
+>8. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-2-:-SCSS-%ED%95%B5%EC%8B%AC%EB%AC%B8%EB%B2%95-(%EC%9E%91%EC%84%B1%EC%A4%91)#float--%EC%82%AC%EC%9A%A9-%EC%8B%9C-clearfix-%EA%B0%80%EC%83%81%EC%9A%94%EC%86%8C-%EB%A7%8C%EB%93%A4%EA%B8%B0">float  사용 시 clearfix 가상요소 만들기</a><br>
 
 ***
 
