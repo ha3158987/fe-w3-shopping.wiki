@@ -1,6 +1,12 @@
 # Newly Learned...
 >##### 목차
-
+>1. <a href="">Variable 만들기</a>
+>2. <a href="">Nesting 하기</a>
+>3. <a href="">link & :hover </a>
+>4. <a href="">darken() & lighten()</a>
+>5. <a href="">Mixins</a>
+>6. <a href=""></a>
+>7. <a href="">float  사용 시 clearfix 가상요소 만들기</a>
 
 ***
 
@@ -115,6 +121,27 @@ $color-tertiary: #b83b5e; //pink
 background-color: darken($color-secondary, 15%);
 background-color: lighten($color-tertiary, 10%);
 ```
+
+***
+
+* ## Mixins
+
+Mixin이란 재사용을 목적으로 묶어놓은 코드뭉치로, `@mixin`으로 정의하고, `@include`로 호출한다.<br>
+이렇게 `@mixin`을 정의해주면, `@include`를 사용해서 하위 어디에서든 `clearfix`에 포함된 속성들을 적용할 수 있게된다. 
+```scss
+@mixin clearfix {
+  &::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+}
+
+nav {
+  @include clearfix;
+}
+```
+
 
 ***
 
