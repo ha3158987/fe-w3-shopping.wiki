@@ -1,4 +1,4 @@
-# Newly Learned...
+# Newly Learned 📕
 > ##### 목차 <br>
 > 1. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-1-:-SASS,-SCSS,-nodemon-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0#preprocessor%EC%A0%84%EC%B2%98%EB%A6%AC%EA%B8%B0">Preprocessor(전처리기)</a> <br>
 > 2. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-1-:-SASS,-SCSS,-nodemon-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0#npm-node-package-manager">npm (node package manager)</a> <br>
