@@ -5,7 +5,6 @@
 ***
 
 ### Grid 사용하기
-오랫동안 to-learn list에 묵혀졌었던 grid를 오늘에서야 공부해보았다.
 grid로 깔끔한 네모박스들을 만들어보자! 
 ```html
 <div class="container">
