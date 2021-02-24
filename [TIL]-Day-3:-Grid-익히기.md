@@ -29,13 +29,15 @@ grid로 깔끔한 네모박스들을 만들어보자!
 }
 
 .item:nth-child(1) {
-  grid-column: 1 / 3; //열을 1번에서 3이 있는 위치까지 늘린다는 뜻.
+  grid-column: 1 / 3; //1번 박스를 1번에서 3이 있는 위치까지 늘린다는 뜻.
 }
 
 .item:nth-child(2) {
-  grid-column: 3 / 6; //열을 3번에서 6이 있는 위치까지 늘린다는 뜻.
+  grid-column: 3 / 6; //2번 박스를 3번에서 6이 있는 위치까지 늘린다는 뜻.
 }
 ```
+위 예시를 실행하면 아래와 같은 그리드 박스가 생긴다.<br>
+![image](https://user-images.githubusercontent.com/65105537/109036499-02315600-770d-11eb-83f1-4a13344e6c51.png)
 ![image](https://user-images.githubusercontent.com/65105537/109035310-dbbeeb00-770b-11eb-99fb-8a61804f07b1.png)
 #### <a href="https://codepen.io/letsBeCodeGenius/pen/poNWeaK" target="_blank">codepen에서 보기</a><br>
 찐도움이 되었던 블로그: https://heropy.blog/2019/08/17/css-grid/
