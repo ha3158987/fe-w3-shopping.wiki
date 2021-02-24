@@ -1,5 +1,5 @@
 > ##### 목차
-> 1. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-3:-Grid-%EC%9D%B5%ED%9E%88%EA%B8%B0#grid-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">Grid</a> 
+> 1. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-3:-Grid-%EC%9D%B5%ED%9E%88%EA%B8%B0#grid-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">Grid 사용하기</a> 
 > 2. <a href="https://github.com/ha3158987/fe-w3-shopping/wiki/%5BTIL%5D-Day-3:-Grid-%EC%9D%B5%ED%9E%88%EA%B8%B0#%ED%98%84%EC%9E%AC%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9">현재진행상황</a>
 
 ***
